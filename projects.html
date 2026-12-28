@@ -315,7 +315,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#e155" id="toc-e155" class="nav-link active" data-scroll-target="#e155">Microprocessor-Based Systems Labs</a></li>
+  <li><a href="#transformer" id="toc-transformer" class="nav-link active" data-scroll-target="#transformer">FPGA Transformer Accelerator</a></li>
+  <li><a href="#e155" id="toc-e155" class="nav-link" data-scroll-target="#e155">Microprocessor-Based Systems Labs</a></li>
   <li><a href="#riscv" id="toc-riscv" class="nav-link" data-scroll-target="#riscv">Multicycle RISC-V Processor</a></li>
   <li><a href="#e85-labs" id="toc-e85-labs" class="nav-link" data-scroll-target="#e85-labs">FPGA State Machine and Keyboard Labs</a></li>
   <li><a href="#rov" id="toc-rov" class="nav-link" data-scroll-target="#rov">Submersible ROV</a></li>
@@ -345,6 +346,14 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="transformer" class="level2">
+<h2 class="anchored" data-anchor-id="transformer">FPGA Transformer Accelerator</h2>
+<p><span class="entry-meta">Microprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026</span></p>
+<p>With Angela Zheng, ran a two-layer, 103,000-parameter character-level transformer on a Lattice iCE40UP5K FPGA, hosted by an STM32L432KC that reads a PS/2 keyboard and completes typed names on a VGA display. An eight-lane vector processor on all eight DSP blocks reads one weight per lane per cycle from SPRAM and generates each letter in 357 us, with every score in an on-hardware test sequence matching a bit-exact integer model.</p>
+<p>I trained the model and wrote its integer reference and assembler, along with the MCU model loading and sampling. In RTL, I designed the processor’s control path and SPI interface: the instruction sequencer, program memory, SPI slave, and command decoder, plus the vector registers and score buffer. I wrote self-checking testbenches for the control path and the complete design. To close timing at 48 MHz with 90% of the LUTs in use, I repipelined the element-wise vector unit and registered critical control paths in the matrix-vector engine and command decoder.</p>
+<p>See the <a href="https://angelazzzzz.github.io/ice40-transformer-accelerator/">full project site</a>.</p>
+<p><strong>Skills:</strong> SystemVerilog, Lattice Radiant, timing closure, fixed-point arithmetic, C, Python</p>
+</section>
 <section id="e155" class="level2">
 <h2 class="anchored" data-anchor-id="e155">Microprocessor-Based Systems Labs</h2>
 <p><span class="entry-meta">Microprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026</span></p>

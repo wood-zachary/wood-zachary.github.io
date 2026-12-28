@@ -242,7 +242,7 @@
     "href": "index.html",
     "title": "Zachary Wood",
     "section": "",
-    "text": "Zachary Wood is a junior computer science major at Harvey Mudd College. Their academic and career interests are in computer engineering, particularly FPGA and digital circuit design and verification, computer architecture for CPUs and GPUs, and analog circuit design for sensors and mixed-signal ASICs. They are a member of the Harvey Mudd Analog Circuit Engineering (ACE) Lab, headed by Matthew Spencer, and the Harvey Mudd Sustainability and Network Design (SAND) Lab, headed by Arthi Padmanabhan. Outside of computer engineering, they can be found bouldering, practicing Brazilian Jiu-Jitsu, reading and writing fantasy and science fiction, or studying Mandarin.\n\n\n  \n    \n    \n      Coursework\n      Microprocessor Systems Labs\n    \n  \n  \n    \n    \n      Coursework\n      Multicycle RISC-V Processor\n    \n  \n  \n    \n    \n      ACE Lab\n      EPG Sensor Firmware\n    \n  \n  \n    \n    \n      SAND Lab\n      Bot Traffic Energy Analysis\n    \n  \n  \n    \n    \n      Coursework\n      Submersible ROV"
+    "text": "Zachary Wood is a junior computer science major at Harvey Mudd College. Their academic and career interests are in computer engineering, particularly FPGA and digital circuit design and verification, computer architecture for CPUs and GPUs, and analog circuit design for sensors and mixed-signal ASICs. They are a member of the Harvey Mudd Analog Circuit Engineering (ACE) Lab, headed by Matthew Spencer, and the Harvey Mudd Sustainability and Network Design (SAND) Lab, headed by Arthi Padmanabhan. Outside of computer engineering, they can be found bouldering, practicing Brazilian Jiu-Jitsu, reading and writing fantasy and science fiction, or studying Mandarin.\n\n\n  \n    \n    \n      Coursework\n      FPGA Transformer Accelerator\n    \n  \n  \n    \n    \n      Coursework\n      Microprocessor Systems Labs\n    \n  \n  \n    \n    \n      Coursework\n      Multicycle RISC-V Processor\n    \n  \n  \n    \n    \n      ACE Lab\n      EPG Sensor Firmware\n    \n  \n  \n    \n    \n      SAND Lab\n      Bot Traffic Energy Analysis\n    \n  \n  \n    \n    \n      Coursework\n      Submersible ROV"
   },
   {
     "objectID": "labs/lab2/lab2.html",
@@ -396,14 +396,21 @@
     "href": "projects.html",
     "title": "Class Projects",
     "section": "",
-    "text": "Microprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026\nFPGA and microcontroller labs on a Lattice iCE40UP5K FPGA and an STM32L432KC microcontroller, each documented in a full lab report. See the lab reports."
+    "text": "Microprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026\nWith Angela Zheng, ran a two-layer, 103,000-parameter character-level transformer on a Lattice iCE40UP5K FPGA, hosted by an STM32L432KC that reads a PS/2 keyboard and completes typed names on a VGA display. An eight-lane vector processor on all eight DSP blocks reads one weight per lane per cycle from SPRAM and generates each letter in 357 us, with every score in an on-hardware test sequence matching a bit-exact integer model.\nI trained the model and wrote its integer reference and assembler, along with the MCU model loading and sampling. In RTL, I designed the processor’s control path and SPI interface: the instruction sequencer, program memory, SPI slave, and command decoder, plus the vector registers and score buffer. I wrote self-checking testbenches for the control path and the complete design. To close timing at 48 MHz with 90% of the LUTs in use, I repipelined the element-wise vector unit and registered critical control paths in the matrix-vector engine and command decoder.\nSee the full project site.\nSkills: SystemVerilog, Lattice Radiant, timing closure, fixed-point arithmetic, C, Python"
+  },
+  {
+    "objectID": "projects.html#transformer",
+    "href": "projects.html#transformer",
+    "title": "Class Projects",
+    "section": "",
+    "text": "Microprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026\nWith Angela Zheng, ran a two-layer, 103,000-parameter character-level transformer on a Lattice iCE40UP5K FPGA, hosted by an STM32L432KC that reads a PS/2 keyboard and completes typed names on a VGA display. An eight-lane vector processor on all eight DSP blocks reads one weight per lane per cycle from SPRAM and generates each letter in 357 us, with every score in an on-hardware test sequence matching a bit-exact integer model.\nI trained the model and wrote its integer reference and assembler, along with the MCU model loading and sampling. In RTL, I designed the processor’s control path and SPI interface: the instruction sequencer, program memory, SPI slave, and command decoder, plus the vector registers and score buffer. I wrote self-checking testbenches for the control path and the complete design. To close timing at 48 MHz with 90% of the LUTs in use, I repipelined the element-wise vector unit and registered critical control paths in the matrix-vector engine and command decoder.\nSee the full project site.\nSkills: SystemVerilog, Lattice Radiant, timing closure, fixed-point arithmetic, C, Python"
   },
   {
     "objectID": "projects.html#e155",
     "href": "projects.html#e155",
     "title": "Class Projects",
-    "section": "",
-    "text": "Microprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026\nFPGA and microcontroller labs on a Lattice iCE40UP5K FPGA and an STM32L432KC microcontroller, each documented in a full lab report. See the lab reports."
+    "section": "Microprocessor-Based Systems Labs",
+    "text": "Microprocessor-Based Systems Labs\nMicroprocessor-Based Systems: Design and Applications (ENGR155) | Fall 2026\nFPGA and microcontroller labs on a Lattice iCE40UP5K FPGA and an STM32L432KC microcontroller, each documented in a full lab report. See the lab reports."
   },
   {
     "objectID": "projects.html#riscv",
