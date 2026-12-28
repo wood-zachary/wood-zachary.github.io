@@ -33,6 +33,15 @@ reading and writing fantasy and science fiction, or studying Mandarin.
 
 ```{=html}
 <div class="proj-grid">
+  <a class="proj-card" href="projects.html#transformer">
+    <img class="proj-img" src="images/transformer_demo.jpg"
+         alt="VGA display of names completed by the FPGA transformer">
+    <div class="proj-label">
+      <p class="proj-context">Coursework</p>
+      <p class="proj-name">FPGA Transformer Accelerator</p>
+    </div>
+  </a>
+
   <a class="proj-card" href="labs.html">
     <img class="proj-img" src="labs/lab1/images/lab1_assembled_board.JPEG"
          alt="Assembled development board with an FPGA and a microcontroller">

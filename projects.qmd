@@ -2,6 +2,32 @@
 title: "Class Projects"
 ---
 
+## FPGA Transformer Accelerator {#transformer}
+
+[Microprocessor-Based Systems: Design and Applications (ENGR155) |
+Fall 2026]{.entry-meta}
+
+With Angela Zheng, ran a two-layer, 103,000-parameter character-level
+transformer on a Lattice iCE40UP5K FPGA, hosted by an STM32L432KC that reads
+a PS/2 keyboard and completes typed names on a VGA display. An eight-lane
+vector processor on all eight DSP blocks reads one weight per lane per cycle
+from SPRAM and generates each letter in 357 us, with every score in an
+on-hardware test sequence matching a bit-exact integer model.
+
+I trained the model and wrote its integer reference and assembler, along with
+the MCU model loading and sampling. In RTL, I designed the processor's control
+path and SPI interface: the instruction sequencer, program memory, SPI slave,
+and command decoder, plus the vector registers and score buffer. I wrote
+self-checking testbenches for the control path and the complete design. To
+close timing at 48 MHz with 90% of the LUTs in use, I repipelined the
+element-wise vector unit and registered critical control paths in the
+matrix-vector engine and command decoder.
+
+See the [full project site](https://angelazzzzz.github.io/ice40-transformer-accelerator/).
+
+**Skills:** SystemVerilog, Lattice Radiant, timing closure, fixed-point
+arithmetic, C, Python
+
 ## Microprocessor-Based Systems Labs {#e155}
 
 [Microprocessor-Based Systems: Design and Applications (ENGR155) |
